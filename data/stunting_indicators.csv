@@ -1,0 +1,251 @@
+district_id,district,province,stunting_pct,poverty_rate,sanitation_pct,education_years,healthcare_access,low_birthweight_pct,clean_water_pct
+D001,Kabupaten/Kota 1,Lampung,14.85,7.15,76.9,8.7,52.8,7.61,60.5
+D002,Kabupaten/Kota 2,Papua,18.91,14.43,93.1,10.15,60.8,7.69,49.3
+D003,Kabupaten/Kota 3,Sulawesi Selatan,21.83,15.72,49.6,8.95,61.2,14.1,61.8
+D004,Kabupaten/Kota 4,Kalimantan Barat,19.78,31.72,78.9,10.98,84.7,6.61,86.1
+D005,Kabupaten/Kota 5,Sulawesi Selatan,18.64,13.34,61.0,11.63,71.6,8.99,54.7
+D006,Kabupaten/Kota 6,Lampung,27.45,29.63,81.0,5.26,58.7,6.09,66.5
+D007,Kabupaten/Kota 7,Sulawesi Selatan,18.72,12.7,65.7,6.91,71.1,3.18,50.1
+D008,Kabupaten/Kota 8,Banten,21.88,21.04,52.2,10.87,52.6,14.64,85.6
+D009,Kabupaten/Kota 9,Jawa Barat,20.67,23.36,80.4,5.77,90.2,14.88,84.6
+D010,Kabupaten/Kota 10,Kalimantan Barat,14.51,12.23,90.2,7.65,73.2,7.66,69.2
+D011,Kabupaten/Kota 11,Nusa Tenggara Timur,16.53,11.6,85.0,9.01,73.0,7.71,74.5
+D012,Kabupaten/Kota 12,Lampung,24.82,28.17,40.2,5.33,60.7,9.33,90.4
+D013,Kabupaten/Kota 13,Lampung,23.3,32.63,86.7,6.92,86.5,4.84,74.7
+D014,Kabupaten/Kota 14,Jawa Timur,23.28,34.41,94.4,6.29,89.0,9.98,90.4
+D015,Kabupaten/Kota 15,Sulawesi Selatan,27.84,29.46,55.4,7.65,90.3,7.43,47.6
+D016,Kabupaten/Kota 16,Nusa Tenggara Timur,19.67,30.98,59.6,10.56,84.9,6.44,79.4
+D017,Kabupaten/Kota 17,Sulawesi Selatan,21.38,19.73,40.2,5.84,77.6,6.72,72.8
+D018,Kabupaten/Kota 18,Jawa Timur,22.02,7.87,37.0,7.49,66.5,13.08,61.1
+D019,Kabupaten/Kota 19,Jawa Barat,16.66,20.19,79.5,11.34,31.9,8.96,92.5
+D020,Kabupaten/Kota 20,Jawa Tengah,29.48,35.07,85.7,9.06,32.1,10.99,63.2
+D021,Kabupaten/Kota 21,Jawa Tengah,16.28,8.18,88.6,5.1,67.9,8.78,50.0
+D022,Kabupaten/Kota 22,Banten,23.18,22.0,38.9,11.31,45.0,8.24,55.0
+D023,Kabupaten/Kota 23,Jawa Barat,25.1,25.01,89.7,10.45,39.5,14.22,52.3
+D024,Kabupaten/Kota 24,Sulawesi Selatan,32.86,26.8,47.1,9.06,33.4,14.07,91.4
+D025,Kabupaten/Kota 25,Sulawesi Selatan,18.35,7.83,70.2,5.61,88.3,11.6,73.4
+D026,Kabupaten/Kota 26,Jawa Tengah,19.26,15.93,65.7,9.89,61.5,12.21,89.1
+D027,Kabupaten/Kota 27,Sumatera Utara,18.87,22.99,54.6,9.09,63.5,5.16,77.3
+D028,Kabupaten/Kota 28,Nusa Tenggara Timur,32.79,31.44,50.1,6.76,42.7,3.25,60.7
+D029,Kabupaten/Kota 29,Jawa Tengah,19.79,8.79,46.6,7.89,55.0,12.63,90.7
+D030,Kabupaten/Kota 30,Banten,28.74,34.1,48.4,9.98,59.1,6.02,52.8
+D031,Kabupaten/Kota 31,Jawa Tengah,26.34,22.62,57.2,10.8,31.3,9.9,60.6
+D032,Kabupaten/Kota 32,Nusa Tenggara Timur,29.34,34.56,90.0,8.25,30.8,5.83,42.2
+D033,Kabupaten/Kota 33,Lampung,29.97,30.11,39.0,6.01,81.2,9.02,87.6
+D034,Kabupaten/Kota 34,Jawa Barat,33.6,31.73,36.4,6.19,75.5,9.56,58.7
+D035,Kabupaten/Kota 35,Jawa Timur,25.37,35.89,81.0,9.27,53.5,4.56,51.6
+D036,Kabupaten/Kota 36,Kalimantan Barat,18.08,12.46,56.1,10.3,82.7,3.96,56.1
+D037,Kabupaten/Kota 37,Jawa Barat,18.24,14.99,78.4,7.51,83.1,9.22,57.6
+D038,Kabupaten/Kota 38,Jawa Tengah,30.42,28.84,47.1,8.29,78.1,11.8,90.3
+D039,Kabupaten/Kota 39,Banten,25.32,9.94,78.2,8.29,45.3,14.48,54.9
+D040,Kabupaten/Kota 40,Sulawesi Selatan,8.05,8.3,89.2,8.74,77.9,10.7,83.2
+D041,Kabupaten/Kota 41,Banten,22.05,23.78,42.1,10.29,48.2,11.59,89.2
+D042,Kabupaten/Kota 42,Jawa Timur,37.26,35.1,74.8,6.49,40.9,13.98,51.3
+D043,Kabupaten/Kota 43,Papua,24.42,21.97,43.6,7.38,57.8,5.73,62.8
+D044,Kabupaten/Kota 44,Banten,27.36,32.26,94.9,7.75,33.4,13.39,81.7
+D045,Kabupaten/Kota 45,Sulawesi Selatan,25.82,26.21,55.3,6.27,74.2,5.42,72.9
+D046,Kabupaten/Kota 46,Kalimantan Barat,20.74,18.1,46.3,8.84,55.8,13.37,94.4
+D047,Kabupaten/Kota 47,Sumatera Utara,24.01,15.49,45.8,9.77,39.5,9.73,94.4
+D048,Kabupaten/Kota 48,Jawa Timur,30.42,35.69,40.8,10.72,32.3,7.13,76.4
+D049,Kabupaten/Kota 49,Banten,14.91,11.5,93.8,5.06,58.7,13.0,80.8
+D050,Kabupaten/Kota 50,Sumatera Utara,23.0,31.91,93.1,5.7,78.1,9.98,77.7
+D051,Kabupaten/Kota 51,Jawa Barat,25.25,33.75,69.7,5.57,64.1,4.3,66.4
+D052,Kabupaten/Kota 52,Nusa Tenggara Timur,25.08,31.5,85.8,11.05,77.5,6.56,69.4
+D053,Kabupaten/Kota 53,Kalimantan Barat,27.33,27.22,48.7,5.6,86.1,10.38,79.8
+D054,Kabupaten/Kota 54,Lampung,11.85,14.59,88.3,8.67,49.8,14.51,88.6
+D055,Kabupaten/Kota 55,Nusa Tenggara Timur,24.52,23.22,61.3,8.33,66.5,13.07,70.9
+D056,Kabupaten/Kota 56,Sulawesi Selatan,25.52,22.58,40.4,7.68,79.5,6.68,74.8
+D057,Kabupaten/Kota 57,Sumatera Utara,20.56,15.53,65.1,6.8,32.3,7.4,72.0
+D058,Kabupaten/Kota 58,Sulawesi Selatan,33.9,7.8,44.8,7.0,38.9,9.59,43.9
+D059,Kabupaten/Kota 59,Kalimantan Barat,26.8,25.24,43.6,8.58,50.6,8.04,67.4
+D060,Kabupaten/Kota 60,Sulawesi Selatan,17.66,12.01,72.4,11.55,74.1,9.79,71.7
+D061,Kabupaten/Kota 61,Banten,21.59,20.12,55.5,9.24,32.5,6.71,59.1
+D062,Kabupaten/Kota 62,Jawa Timur,19.86,13.15,39.6,9.13,44.1,4.26,72.1
+D063,Kabupaten/Kota 63,Jawa Barat,14.83,28.26,83.0,11.55,89.7,9.66,82.8
+D064,Kabupaten/Kota 64,Sumatera Utara,21.49,13.64,75.6,6.53,45.0,6.7,67.1
+D065,Kabupaten/Kota 65,Papua,15.79,8.98,67.6,6.52,46.3,8.82,61.0
+D066,Kabupaten/Kota 66,Nusa Tenggara Timur,21.64,19.68,75.5,6.91,64.2,14.56,63.0
+D067,Kabupaten/Kota 67,Jawa Tengah,29.33,28.49,56.9,9.94,87.1,6.03,56.0
+D068,Kabupaten/Kota 68,Banten,19.82,30.07,73.1,5.95,75.5,9.53,95.2
+D069,Kabupaten/Kota 69,Jawa Barat,21.18,13.9,86.4,7.26,38.4,9.69,43.5
+D070,Kabupaten/Kota 70,Jawa Timur,20.35,19.72,39.7,10.02,64.2,7.46,64.4
+D071,Kabupaten/Kota 71,Jawa Barat,19.57,7.87,55.9,5.49,58.6,3.69,60.4
+D072,Kabupaten/Kota 72,Jawa Tengah,24.89,35.57,84.2,11.6,67.9,14.09,55.8
+D073,Kabupaten/Kota 73,Jawa Barat,15.21,10.18,87.7,11.72,82.6,9.38,58.2
+D074,Kabupaten/Kota 74,Jawa Tengah,21.2,24.86,89.7,7.26,71.3,7.96,68.8
+D075,Kabupaten/Kota 75,Nusa Tenggara Timur,18.1,17.17,81.3,6.58,67.3,5.11,64.5
+D076,Kabupaten/Kota 76,Kalimantan Barat,24.14,26.1,58.4,6.73,72.4,6.02,77.7
+D077,Kabupaten/Kota 77,Kalimantan Barat,24.73,28.69,53.5,9.87,86.1,14.4,90.8
+D078,Kabupaten/Kota 78,Lampung,13.81,15.3,94.2,9.36,52.1,11.65,77.7
+D079,Kabupaten/Kota 79,Lampung,13.19,12.56,90.9,10.01,43.3,6.09,56.5
+D080,Kabupaten/Kota 80,Lampung,21.12,34.72,77.5,7.04,56.6,3.63,95.7
+D081,Kabupaten/Kota 81,Kalimantan Barat,24.37,18.63,58.4,11.29,75.6,12.67,46.5
+D082,Kabupaten/Kota 82,Sulawesi Selatan,15.08,13.21,72.0,7.52,58.2,11.49,73.5
+D083,Kabupaten/Kota 83,Sulawesi Selatan,22.68,20.44,60.0,6.15,67.0,10.35,70.8
+D084,Kabupaten/Kota 84,Jawa Barat,18.37,10.12,35.7,7.78,50.1,6.9,61.0
+D085,Kabupaten/Kota 85,Sumatera Utara,25.75,30.54,43.4,9.84,82.1,10.06,95.2
+D086,Kabupaten/Kota 86,Jawa Timur,13.77,8.17,73.2,11.13,31.5,5.03,86.3
+D087,Kabupaten/Kota 87,Jawa Barat,33.04,27.43,35.0,6.88,53.4,12.87,63.7
+D088,Kabupaten/Kota 88,Jawa Timur,21.54,19.54,70.7,8.83,49.3,6.82,59.3
+D089,Kabupaten/Kota 89,Papua,24.04,24.68,39.2,7.29,30.7,6.89,90.2
+D090,Kabupaten/Kota 90,Jawa Timur,28.67,28.48,47.3,8.87,31.0,5.78,63.8
+D091,Kabupaten/Kota 91,Nusa Tenggara Timur,25.96,33.12,40.4,7.69,84.8,6.36,88.4
+D092,Kabupaten/Kota 92,Papua,33.17,28.16,64.4,7.14,58.6,7.0,52.3
+D093,Kabupaten/Kota 93,Papua,22.02,34.22,92.2,5.94,62.3,7.31,57.4
+D094,Kabupaten/Kota 94,Jawa Timur,21.08,8.5,70.2,6.51,31.1,13.87,72.0
+D095,Kabupaten/Kota 95,Sulawesi Selatan,24.16,27.85,80.4,9.48,37.5,7.18,93.4
+D096,Kabupaten/Kota 96,Lampung,21.72,30.62,72.5,9.39,32.5,3.29,72.2
+D097,Kabupaten/Kota 97,Sulawesi Selatan,21.21,8.22,50.9,9.76,74.6,13.75,43.4
+D098,Kabupaten/Kota 98,Jawa Barat,26.36,25.21,36.4,9.9,55.8,5.41,62.8
+D099,Kabupaten/Kota 99,Banten,29.04,28.98,72.0,9.85,56.0,14.88,60.1
+D100,Kabupaten/Kota 100,Sulawesi Selatan,13.71,10.04,81.2,10.14,60.2,9.02,73.0
+D101,Kabupaten/Kota 101,Sumatera Utara,10.5,19.2,82.8,10.08,61.2,3.9,65.8
+D102,Kabupaten/Kota 102,Papua,29.36,23.76,69.9,8.04,34.0,12.56,63.5
+D103,Kabupaten/Kota 103,Jawa Tengah,19.75,11.53,48.9,5.81,91.3,11.85,43.1
+D104,Kabupaten/Kota 104,Sumatera Utara,26.01,9.05,51.7,6.77,40.1,11.11,50.6
+D105,Kabupaten/Kota 105,Jawa Tengah,29.66,32.55,62.8,7.62,34.8,7.3,55.3
+D106,Kabupaten/Kota 106,Papua,24.96,30.29,64.3,7.56,78.8,8.02,55.3
+D107,Kabupaten/Kota 107,Jawa Tengah,19.5,26.09,53.9,9.53,90.7,7.47,65.4
+D108,Kabupaten/Kota 108,Lampung,21.87,7.41,47.0,7.66,71.6,10.52,42.9
+D109,Kabupaten/Kota 109,Sumatera Utara,15.81,23.32,66.1,11.68,59.0,3.81,59.5
+D110,Kabupaten/Kota 110,Papua,22.65,31.9,93.2,8.77,51.1,9.62,64.0
+D111,Kabupaten/Kota 111,Jawa Timur,18.27,26.34,87.3,11.23,70.2,7.23,54.4
+D112,Kabupaten/Kota 112,Lampung,6.91,13.63,94.2,11.79,78.7,4.86,40.5
+D113,Kabupaten/Kota 113,Kalimantan Barat,13.4,7.04,60.5,11.6,33.8,3.47,60.5
+D114,Kabupaten/Kota 114,Lampung,20.84,7.72,45.6,6.38,35.8,8.1,87.1
+D115,Kabupaten/Kota 115,Nusa Tenggara Timur,23.27,31.9,75.5,9.47,60.6,5.81,83.4
+D116,Kabupaten/Kota 116,Papua,16.15,17.08,69.9,11.55,63.0,4.39,81.3
+D117,Kabupaten/Kota 117,Lampung,35.12,33.78,48.7,7.04,78.7,14.54,63.2
+D118,Kabupaten/Kota 118,Lampung,27.86,20.35,40.7,5.33,35.2,14.78,82.2
+D119,Kabupaten/Kota 119,Banten,15.26,16.77,69.3,11.0,65.6,5.21,54.6
+D120,Kabupaten/Kota 120,Sumatera Utara,24.1,31.29,89.4,6.4,30.1,5.28,53.5
+D121,Kabupaten/Kota 121,Jawa Timur,35.11,34.47,81.6,7.34,42.9,14.4,53.6
+D122,Kabupaten/Kota 122,Jawa Timur,26.12,24.9,43.7,10.57,74.6,12.21,57.2
+D123,Kabupaten/Kota 123,Sumatera Utara,21.07,32.84,87.1,6.4,56.2,8.19,95.4
+D124,Kabupaten/Kota 124,Banten,28.26,25.21,40.9,5.89,41.9,5.2,88.7
+D125,Kabupaten/Kota 125,Jawa Timur,12.14,19.68,66.2,9.72,53.7,3.22,85.8
+D126,Kabupaten/Kota 126,Papua,18.79,30.77,65.5,10.16,69.1,9.3,85.1
+D127,Kabupaten/Kota 127,Sulawesi Selatan,34.57,35.47,58.3,8.12,42.7,13.46,57.4
+D128,Kabupaten/Kota 128,Jawa Timur,26.83,28.51,65.7,9.79,37.8,6.7,72.8
+D129,Kabupaten/Kota 129,Jawa Timur,11.66,10.47,79.4,11.59,55.3,6.14,74.7
+D130,Kabupaten/Kota 130,Jawa Barat,17.49,10.08,51.3,7.12,37.5,11.62,88.8
+D131,Kabupaten/Kota 131,Kalimantan Barat,19.71,14.56,71.3,6.48,39.2,6.21,66.3
+D132,Kabupaten/Kota 132,Jawa Barat,13.28,7.85,61.9,9.1,71.9,4.33,68.5
+D133,Kabupaten/Kota 133,Nusa Tenggara Timur,18.3,17.94,75.5,7.02,86.6,5.91,43.5
+D134,Kabupaten/Kota 134,Sulawesi Selatan,25.18,34.01,72.0,5.83,56.5,3.18,43.4
+D135,Kabupaten/Kota 135,Sulawesi Selatan,32.48,34.7,84.1,9.79,69.5,14.89,46.2
+D136,Kabupaten/Kota 136,Jawa Tengah,18.87,9.29,65.8,9.16,47.6,8.5,68.9
+D137,Kabupaten/Kota 137,Jawa Timur,20.87,20.07,81.3,10.97,40.9,12.86,71.8
+D138,Kabupaten/Kota 138,Sumatera Utara,26.64,26.6,70.2,10.79,77.6,14.1,66.1
+D139,Kabupaten/Kota 139,Sumatera Utara,26.56,24.6,88.3,9.92,52.6,14.94,40.9
+D140,Kabupaten/Kota 140,Lampung,10.73,9.74,66.5,9.95,47.4,4.74,83.4
+D141,Kabupaten/Kota 141,Papua,19.8,22.2,55.7,11.25,65.5,7.58,49.8
+D142,Kabupaten/Kota 142,Papua,27.02,18.91,71.5,6.92,52.0,14.72,93.9
+D143,Kabupaten/Kota 143,Sumatera Utara,18.08,15.25,90.1,7.01,41.1,9.75,91.0
+D144,Kabupaten/Kota 144,Sulawesi Selatan,21.73,23.89,61.9,7.4,43.8,4.74,72.8
+D145,Kabupaten/Kota 145,Jawa Timur,23.69,20.05,81.1,9.0,69.4,10.31,54.9
+D146,Kabupaten/Kota 146,Jawa Timur,28.51,28.99,38.7,8.14,51.1,8.34,81.9
+D147,Kabupaten/Kota 147,Sulawesi Selatan,18.82,9.79,44.6,6.29,62.3,10.68,72.2
+D148,Kabupaten/Kota 148,Banten,21.37,19.13,85.1,11.8,49.4,13.45,71.5
+D149,Kabupaten/Kota 149,Jawa Barat,21.86,20.19,72.3,11.54,45.5,8.65,68.9
+D150,Kabupaten/Kota 150,Jawa Barat,12.55,8.66,82.8,9.49,86.8,8.42,59.0
+D151,Kabupaten/Kota 151,Jawa Barat,15.71,23.29,89.9,8.33,90.4,11.96,94.5
+D152,Kabupaten/Kota 152,Nusa Tenggara Timur,21.79,26.63,56.9,10.72,68.5,10.3,81.8
+D153,Kabupaten/Kota 153,Jawa Barat,23.64,16.37,69.1,5.97,38.4,7.15,55.3
+D154,Kabupaten/Kota 154,Banten,25.77,13.28,50.9,8.73,43.7,13.89,42.8
+D155,Kabupaten/Kota 155,Sulawesi Selatan,26.66,31.61,63.8,7.72,40.8,7.66,83.2
+D156,Kabupaten/Kota 156,Jawa Barat,24.63,15.01,82.3,5.09,69.7,14.83,69.8
+D157,Kabupaten/Kota 157,Lampung,12.95,9.06,78.9,8.03,52.0,5.32,56.0
+D158,Kabupaten/Kota 158,Banten,18.2,18.39,75.4,8.7,58.9,14.28,94.3
+D159,Kabupaten/Kota 159,Jawa Barat,21.09,24.72,91.9,10.41,58.0,9.16,51.2
+D160,Kabupaten/Kota 160,Jawa Barat,23.33,26.2,52.5,7.26,46.3,10.34,72.4
+D161,Kabupaten/Kota 161,Banten,16.02,10.56,46.6,11.49,82.8,8.77,69.8
+D162,Kabupaten/Kota 162,Sumatera Utara,31.64,28.09,64.8,6.18,61.9,11.08,48.4
+D163,Kabupaten/Kota 163,Nusa Tenggara Timur,37.04,28.34,42.0,5.18,50.7,11.34,45.2
+D164,Kabupaten/Kota 164,Papua,12.9,10.38,77.0,9.05,62.4,9.04,81.8
+D165,Kabupaten/Kota 165,Nusa Tenggara Timur,25.69,30.23,62.8,5.18,70.8,7.12,72.6
+D166,Kabupaten/Kota 166,Banten,33.77,29.88,40.0,9.8,45.7,9.03,42.9
+D167,Kabupaten/Kota 167,Banten,27.65,26.11,89.7,6.64,79.4,12.64,51.7
+D168,Kabupaten/Kota 168,Banten,26.24,26.44,51.8,6.07,65.8,14.89,90.0
+D169,Kabupaten/Kota 169,Jawa Barat,17.35,11.95,60.8,6.17,66.2,8.0,73.6
+D170,Kabupaten/Kota 170,Banten,23.4,22.28,77.0,7.8,77.6,9.79,40.4
+D171,Kabupaten/Kota 171,Lampung,23.35,19.65,37.3,6.43,44.6,6.69,68.0
+D172,Kabupaten/Kota 172,Jawa Tengah,25.04,25.91,38.6,7.93,75.9,9.54,68.0
+D173,Kabupaten/Kota 173,Sulawesi Selatan,23.77,20.95,50.6,5.97,54.0,6.21,60.2
+D174,Kabupaten/Kota 174,Kalimantan Barat,24.12,30.75,61.7,8.27,42.8,5.13,90.0
+D175,Kabupaten/Kota 175,Papua,24.46,13.79,50.9,10.4,75.0,14.8,66.2
+D176,Kabupaten/Kota 176,Nusa Tenggara Timur,25.41,35.59,78.8,6.67,61.4,14.61,61.1
+D177,Kabupaten/Kota 177,Kalimantan Barat,16.14,18.09,69.8,10.05,52.7,6.82,86.3
+D178,Kabupaten/Kota 178,Sumatera Utara,13.76,14.96,95.5,5.01,78.5,4.44,68.4
+D179,Kabupaten/Kota 179,Banten,13.24,10.82,79.9,10.31,83.4,13.58,84.8
+D180,Kabupaten/Kota 180,Banten,31.52,30.03,36.2,6.28,66.7,4.2,73.3
+D181,Kabupaten/Kota 181,Nusa Tenggara Timur,20.9,16.69,49.6,6.39,39.8,6.32,57.3
+D182,Kabupaten/Kota 182,Sumatera Utara,22.39,26.76,82.3,5.24,71.6,5.48,72.4
+D183,Kabupaten/Kota 183,Jawa Tengah,26.85,24.96,44.1,7.17,91.3,10.38,90.9
+D184,Kabupaten/Kota 184,Nusa Tenggara Timur,23.87,31.72,84.0,11.4,35.5,5.15,69.9
+D185,Kabupaten/Kota 185,Nusa Tenggara Timur,30.73,26.14,37.4,9.46,47.4,12.04,54.7
+D186,Kabupaten/Kota 186,Nusa Tenggara Timur,22.3,18.82,69.1,10.37,40.7,13.17,94.9
+D187,Kabupaten/Kota 187,Papua,14.11,8.39,77.9,6.05,91.7,13.04,68.4
+D188,Kabupaten/Kota 188,Papua,26.01,20.69,61.3,10.21,35.4,6.73,60.9
+D189,Kabupaten/Kota 189,Banten,28.49,35.34,54.8,9.53,86.4,11.03,78.1
+D190,Kabupaten/Kota 190,Kalimantan Barat,22.88,34.93,74.4,6.08,72.9,7.32,90.2
+D191,Kabupaten/Kota 191,Kalimantan Barat,18.52,8.39,60.5,9.04,57.9,14.34,89.1
+D192,Kabupaten/Kota 192,Banten,12.07,8.65,50.4,6.98,90.8,8.26,69.1
+D193,Kabupaten/Kota 193,Sulawesi Selatan,29.39,18.14,48.9,5.15,52.3,13.92,47.3
+D194,Kabupaten/Kota 194,Banten,21.32,18.71,43.8,10.53,55.3,12.41,86.2
+D195,Kabupaten/Kota 195,Banten,27.18,35.69,59.5,6.58,91.7,3.66,40.8
+D196,Kabupaten/Kota 196,Jawa Timur,27.16,28.79,36.7,8.39,91.1,7.49,75.1
+D197,Kabupaten/Kota 197,Kalimantan Barat,22.8,26.87,63.5,11.76,87.3,9.04,42.6
+D198,Kabupaten/Kota 198,Jawa Timur,24.57,29.59,68.0,9.46,43.6,5.72,87.0
+D199,Kabupaten/Kota 199,Banten,15.67,9.72,61.1,7.87,74.5,5.2,41.2
+D200,Kabupaten/Kota 200,Jawa Barat,9.21,9.65,83.1,9.43,37.2,5.27,83.5
+D201,Kabupaten/Kota 201,Sumatera Utara,15.28,19.91,89.6,5.28,76.6,3.14,62.8
+D202,Kabupaten/Kota 202,Lampung,27.37,24.74,35.2,9.65,85.8,14.86,55.8
+D203,Kabupaten/Kota 203,Kalimantan Barat,17.71,9.3,58.1,10.41,50.6,11.42,70.3
+D204,Kabupaten/Kota 204,Jawa Barat,39.5,32.01,38.3,5.69,60.4,14.45,41.1
+D205,Kabupaten/Kota 205,Papua,17.13,9.34,92.2,6.46,69.8,13.74,53.7
+D206,Kabupaten/Kota 206,Kalimantan Barat,34.72,27.06,36.5,8.16,84.6,12.4,60.0
+D207,Kabupaten/Kota 207,Jawa Barat,23.56,20.12,91.6,8.62,50.2,14.14,45.4
+D208,Kabupaten/Kota 208,Jawa Barat,17.54,35.64,90.0,9.63,87.6,6.06,76.3
+D209,Kabupaten/Kota 209,Sumatera Utara,20.9,10.9,52.1,9.05,36.3,5.76,93.1
+D210,Kabupaten/Kota 210,Banten,24.94,22.28,73.7,8.6,60.2,7.15,51.2
+D211,Kabupaten/Kota 211,Nusa Tenggara Timur,26.43,26.89,49.7,9.7,44.2,5.4,57.0
+D212,Kabupaten/Kota 212,Sumatera Utara,22.78,16.24,79.5,7.58,32.0,10.88,65.5
+D213,Kabupaten/Kota 213,Kalimantan Barat,18.17,19.46,89.2,9.26,51.7,9.05,47.3
+D214,Kabupaten/Kota 214,Lampung,13.17,7.24,81.5,11.6,91.8,6.29,61.6
+D215,Kabupaten/Kota 215,Kalimantan Barat,33.25,34.44,56.9,5.8,65.7,10.55,45.5
+D216,Kabupaten/Kota 216,Banten,11.81,10.04,53.9,10.42,89.9,3.7,62.7
+D217,Kabupaten/Kota 217,Kalimantan Barat,29.96,34.54,95.4,8.73,37.1,11.23,61.9
+D218,Kabupaten/Kota 218,Sulawesi Selatan,19.73,22.97,62.3,6.99,58.6,4.33,88.6
+D219,Kabupaten/Kota 219,Kalimantan Barat,10.85,7.67,56.0,10.43,81.9,4.19,74.2
+D220,Kabupaten/Kota 220,Jawa Barat,32.35,28.6,54.8,6.02,54.2,14.08,74.6
+D221,Kabupaten/Kota 221,Kalimantan Barat,13.93,25.28,88.9,7.16,59.5,7.58,96.0
+D222,Kabupaten/Kota 222,Sulawesi Selatan,26.5,32.27,43.2,10.64,82.3,4.15,66.4
+D223,Kabupaten/Kota 223,Jawa Tengah,21.47,14.69,36.0,6.78,65.4,13.65,93.2
+D224,Kabupaten/Kota 224,Sulawesi Selatan,31.06,22.75,43.1,5.81,88.4,6.45,71.6
+D225,Kabupaten/Kota 225,Nusa Tenggara Timur,19.54,26.0,54.4,5.21,61.8,3.64,85.2
+D226,Kabupaten/Kota 226,Nusa Tenggara Timur,24.1,27.38,47.2,9.17,77.1,10.99,94.1
+D227,Kabupaten/Kota 227,Sumatera Utara,23.92,34.84,40.1,10.68,77.6,6.47,89.4
+D228,Kabupaten/Kota 228,Kalimantan Barat,18.1,10.02,63.5,5.27,43.2,9.88,89.6
+D229,Kabupaten/Kota 229,Sumatera Utara,21.51,13.36,69.4,7.04,60.6,6.36,47.9
+D230,Kabupaten/Kota 230,Jawa Barat,16.09,17.78,66.0,8.06,91.9,3.07,57.9
+D231,Kabupaten/Kota 231,Jawa Barat,19.07,25.48,88.4,11.69,39.7,4.37,45.1
+D232,Kabupaten/Kota 232,Papua,28.55,32.18,74.9,11.99,35.0,13.88,64.2
+D233,Kabupaten/Kota 233,Kalimantan Barat,21.78,21.81,60.7,5.68,37.5,12.07,90.3
+D234,Kabupaten/Kota 234,Banten,33.56,22.95,38.0,9.86,74.3,13.21,45.7
+D235,Kabupaten/Kota 235,Banten,23.73,32.88,68.8,9.97,46.2,5.65,80.8
+D236,Kabupaten/Kota 236,Jawa Tengah,13.51,10.76,72.6,7.09,73.2,7.03,80.1
+D237,Kabupaten/Kota 237,Papua,24.08,16.59,43.3,5.46,80.6,7.75,42.0
+D238,Kabupaten/Kota 238,Kalimantan Barat,30.85,28.32,62.6,6.84,35.6,3.23,87.1
+D239,Kabupaten/Kota 239,Jawa Tengah,20.48,22.77,91.6,8.9,79.2,11.13,52.8
+D240,Kabupaten/Kota 240,Sumatera Utara,22.52,30.29,81.4,7.43,54.5,4.28,77.7
+D241,Kabupaten/Kota 241,Jawa Tengah,24.62,19.43,62.5,6.27,34.4,9.2,53.3
+D242,Kabupaten/Kota 242,Lampung,22.16,13.53,67.9,9.73,52.5,12.49,72.8
+D243,Kabupaten/Kota 243,Sumatera Utara,23.2,29.03,52.6,8.93,58.1,5.93,71.7
+D244,Kabupaten/Kota 244,Sumatera Utara,28.16,35.25,80.8,10.77,40.1,12.31,73.2
+D245,Kabupaten/Kota 245,Jawa Tengah,24.13,23.18,35.2,6.42,66.0,3.87,92.2
+D246,Kabupaten/Kota 246,Sulawesi Selatan,23.22,34.33,78.7,10.17,49.6,6.5,50.2
+D247,Kabupaten/Kota 247,Jawa Timur,23.36,24.51,61.9,6.49,32.1,7.25,75.8
+D248,Kabupaten/Kota 248,Jawa Timur,19.44,8.78,67.5,10.63,47.4,12.57,87.4
+D249,Kabupaten/Kota 249,Banten,19.38,10.58,52.1,9.81,70.4,7.98,72.8
+D250,Kabupaten/Kota 250,Sulawesi Selatan,28.38,26.85,60.9,6.28,77.2,10.76,52.0
